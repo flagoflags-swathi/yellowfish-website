@@ -1332,6 +1332,58 @@
     }
 }
 
+/* ==========================================
+   YELLOW FISH ADS - FINAL HOMEPAGE REFINEMENT
+   ========================================== */
+
+/* 1. FULL WIDTH ALIGNMENT */
+
+@media (min-width: 901px) {
+    .container {
+        width: calc(100% - 48px);
+        max-width: 1600px;
+    }
+
+    #products.section {
+        padding-top: 8px;
+    }
+}
+
+/* 2. PREMIUM PRODUCT RANGE HEADING */
+
+@media (min-width: 901px) {
+
+    .product-range-head {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        align-items: center;
+        gap: 55px;
+        max-width: 100%;
+        text-align: left;
+        margin: 0 auto 42px;
+    }
+
+    .product-range-head h2 {
+        color: #102D55;
+        max-width: 750px;
+        font-size: clamp(34px, 3.2vw, 46px);
+        line-height: 1.15;
+        letter-spacing: -1.5px;
+        margin: 14px 0 0;
+    }
+
+    .product-range-head p {
+        max-width: 620px;
+        margin: 0 0 0 auto;
+        padding-left: 24px;
+        border-left: 3px solid #FFD21F;
+        color: #596579;
+        font-size: 16px;
+        line-height: 1.9;
+        text-align: left;
+    }
+}
+
 
 
 
