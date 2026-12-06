@@ -1248,5 +1248,90 @@
     line-height: 1.7;
 }
 
+/* ==========================================
+   YELLOW FISH ADS - HOMEPAGE LAYOUT REFINEMENT
+   ========================================== */
+
+/* 1. BETTER USE OF FULL SCREEN WIDTH */
+
+@media (min-width: 901px) {
+    .container {
+        width: min(1600px, calc(100% - 64px));
+    }
+}
+
+/* 2. SMOOTHER HERO TO PRODUCT TRANSITION */
+
+@media (min-width: 901px) {
+    .hero {
+        padding-bottom: 85px;
+    }
+
+    .hero::before {
+        height: 95px;
+    }
+
+    #products.section {
+        padding-top: 24px;
+    }
+}
+
+/* 3. PROFESSIONAL PRODUCT HEADING ALIGNMENT */
+
+@media (min-width: 901px) {
+    .product-range-head {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        align-items: end;
+        gap: 40px;
+        max-width: 100%;
+        text-align: left;
+        margin: 0 auto 38px;
+    }
+
+    .product-range-head h2 {
+        max-width: 750px;
+        margin: 12px 0 0;
+    }
+
+    .product-range-head p {
+        max-width: 620px;
+        margin: 0 0 4px auto;
+        text-align: left;
+    }
+}
+
+/* 4. TABLET AND MOBILE SAFETY */
+
+@media (max-width: 900px) {
+    .product-range-head {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .product-range-head p {
+        text-align: center;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 560px) {
+    .container {
+        width: calc(100% - 28px);
+    }
+
+    .hero {
+        padding-bottom: 85px;
+    }
+
+    #products.section {
+        padding-top: 24px;
+    }
+}
+
+
 
 
